@@ -1,7 +1,7 @@
 {
-  "session": "2026-11-23",
-  "data_as_of": "2026-11-23",
-  "stale_days": 1,
+  "session": "2026-11-24",
+  "data_as_of": "2026-11-24",
+  "stale_days": 0,
   "source": "live_latest_session",
   "capital": 1000.0,
   "notes": [],
@@ -9,71 +9,71 @@
     {
       "ticker": "ABBV",
       "archetype": "healthcare",
-      "conviction": 0.5780358100340359,
-      "conviction_p": 0.5780358100340359,
-      "edge_bps": 124.3,
+      "conviction": 0.5755896843370761,
+      "conviction_p": 0.5755896843370761,
+      "edge_bps": 124.7,
       "target_usd": 120.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ABBV"
     },
     {
       "ticker": "ABT",
       "archetype": "healthcare",
-      "conviction": 0.5563144403569605,
-      "conviction_p": 0.5563144403569605,
-      "edge_bps": 119.2,
+      "conviction": 0.5513308280338312,
+      "conviction_p": 0.5513308280338312,
+      "edge_bps": 118.8,
       "target_usd": 120.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ABT"
     },
     {
       "ticker": "ADBE",
       "archetype": "technology",
-      "conviction": 0.5429226749660306,
-      "conviction_p": 0.5429226749660306,
-      "edge_bps": 53.5,
+      "conviction": 0.5385554451498965,
+      "conviction_p": 0.5385554451498965,
+      "edge_bps": 53.0,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ADBE"
     },
     {
       "ticker": "AAPL",
       "archetype": "technology",
-      "conviction": 0.5297384714380196,
-      "conviction_p": 0.5297384714380196,
-      "edge_bps": 21.6,
+      "conviction": 0.5325807933867116,
+      "conviction_p": 0.5325807933867116,
+      "edge_bps": 47.4,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "ticker": "ADNT",
       "archetype": "industrials",
-      "conviction": 0.5229221886997232,
-      "conviction_p": 0.5229221886997232,
-      "edge_bps": 19.7,
+      "conviction": 0.5230517470614686,
+      "conviction_p": 0.5230517470614686,
+      "edge_bps": 18.6,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ADNT"
     },
     {
       "ticker": "AEP",
       "archetype": "utilities",
-      "conviction": 0.5247016895201523,
-      "conviction_p": 0.5247016895201523,
-      "edge_bps": 20.4,
+      "conviction": 0.5261745439697851,
+      "conviction_p": 0.5261745439697851,
+      "edge_bps": 20.3,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/AEP"
     },
     {
       "ticker": "ALGT",
       "archetype": "industrials",
-      "conviction": 0.5140511850329822,
-      "conviction_p": 0.5140511850329822,
-      "edge_bps": 17.4,
+      "conviction": 0.5108733586925844,
+      "conviction_p": 0.5108733586925844,
+      "edge_bps": 17.1,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ALGT"
     },
     {
       "ticker": "AFGE",
       "archetype": "financials",
-      "conviction": 0.5152219463506904,
-      "conviction_p": 0.5152219463506904,
+      "conviction": 0.519080160208246,
+      "conviction_p": 0.519080160208246,
       "edge_bps": 0.0,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/AFGE"
@@ -81,20 +81,20 @@
     {
       "ticker": "AGO",
       "archetype": "financials",
-      "conviction": 0.5304615534671799,
-      "conviction_p": 0.5304615534671799,
+      "conviction": 0.5302264128875269,
+      "conviction_p": 0.5302264128875269,
       "edge_bps": 0.0,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/AGO"
     },
     {
-      "ticker": "ALTG",
-      "archetype": "consumer",
-      "conviction": 0.4943656573559432,
-      "conviction_p": 0.4943656573559432,
-      "edge_bps": 8.1,
+      "ticker": "ABAT",
+      "archetype": "energy_materials",
+      "conviction": 0.48126538301388055,
+      "conviction_p": 0.48126538301388055,
+      "edge_bps": 11.1,
       "target_usd": 0.0,
-      "yahoo_url": "https://finance.yahoo.com/quote/ALTG"
+      "yahoo_url": "https://finance.yahoo.com/quote/ABAT"
     }
   ]
 }
