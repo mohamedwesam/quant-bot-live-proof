@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-25T14:36:49.499696+00:00",
+  "updated_at": "2026-11-27T15:29:05.069441+00:00",
   "is_simulation": true,
   "reports": [
     {
@@ -2132,20 +2132,20 @@
       "date": "2026-11-25",
       "day": 23,
       "is_simulation": true,
-      "headline": "Day 23 \u2014 Nov 25, 2026: Your $1,000.00 budget is now $1,007.60 (+$7.60 / +0.76%).",
+      "headline": "Day 23 \u2014 Nov 25, 2026: Your $1,000.00 budget is now $1,008.75 (+$8.75 / +0.87%).",
       "bullets": [
         "Sold 0.0167 shares ($5.02) of ABBV (healthcare) at $300.52 \u2014 the AI decided to own a little less.",
-        "Held 1.1609 shares of ABT \u2014 you paid $103.37 each and they are now $106.08 each, so you are up $3.14."
+        "Held 1.1609 shares of ABT \u2014 you paid $103.37 each and they are now $108.00 each, so you are up $5.37."
       ],
       "summary": {
         "initial_budget_usd": 1000.0,
         "cash_usd": 764.46,
-        "invested_usd": 243.14,
-        "total_equity_usd": 1007.6,
-        "net_profit_usd": 7.6,
-        "net_profit_pct": 0.7598,
-        "daily_change_usd": 1.08,
-        "daily_change_pct": 0.1071,
+        "invested_usd": 244.29,
+        "total_equity_usd": 1008.75,
+        "net_profit_usd": 8.75,
+        "net_profit_pct": 0.8749,
+        "daily_change_usd": 2.23,
+        "daily_change_pct": 0.2214,
         "total_fees_slippage_usd": 1.24,
         "days_elapsed": 23
       },
@@ -2174,14 +2174,14 @@
             "yahoo_url": "https://finance.yahoo.com/quote/ABBV",
             "decision_locked_at_utc": "2026-11-25T14:36:49.457899+00:00",
             "entry_price": 288.59,
-            "current_price": 300.67
+            "current_price": 297.96
           },
           {
             "ticker": "ABT",
             "yahoo_url": "https://finance.yahoo.com/quote/ABT",
             "decision_locked_at_utc": "2026-11-25T14:36:49.457899+00:00",
             "entry_price": 103.37,
-            "current_price": 106.08
+            "current_price": 108.0
           }
         ]
       },
@@ -2190,11 +2190,11 @@
           "ticker": "ABBV",
           "shares": 0.3991002852913114,
           "entry_price": 288.59423721313476,
-          "current_price": 300.6700134277344,
+          "current_price": 297.9599914550781,
           "cost_basis_usd": 115.18,
-          "current_value_usd": 120.0,
-          "unrealized_pnl_usd": 4.82,
-          "unrealized_pnl_pct": 4.1843,
+          "current_value_usd": 118.92,
+          "unrealized_pnl_usd": 3.74,
+          "unrealized_pnl_pct": 3.2453,
           "archetype": "healthcare",
           "entry_session": "2026-11-23",
           "decision_locked_at_utc": "2026-11-25T14:36:49.457899+00:00",
@@ -2204,14 +2204,102 @@
           "ticker": "ABT",
           "shares": 1.1608597593812795,
           "entry_price": 103.37165969467162,
-          "current_price": 106.08000183105469,
+          "current_price": 108.0,
           "cost_basis_usd": 120.0,
-          "current_value_usd": 123.14,
-          "unrealized_pnl_usd": 3.14,
-          "unrealized_pnl_pct": 2.62,
+          "current_value_usd": 125.37,
+          "unrealized_pnl_usd": 5.37,
+          "unrealized_pnl_pct": 4.4774,
           "archetype": "healthcare",
           "entry_session": "2026-11-23",
           "decision_locked_at_utc": "2026-11-25T14:36:49.457899+00:00",
+          "yahoo_url": "https://finance.yahoo.com/quote/ABT"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "day": 24,
+      "is_simulation": true,
+      "headline": "Day 24 \u2014 Nov 27, 2026: Your $1,000.00 budget is now $1,006.65 (+$6.65 / +0.66%).",
+      "bullets": [
+        "Sold 0.0515 shares ($5.57) of ABT (healthcare) at $108.12 \u2014 the AI decided to own a little less.",
+        "Held 0.3991 shares of ABBV \u2014 you paid $288.59 each and they are now $292.22 each, so you are up $1.45."
+      ],
+      "summary": {
+        "initial_budget_usd": 1000.0,
+        "cash_usd": 770.03,
+        "invested_usd": 236.62,
+        "total_equity_usd": 1006.65,
+        "net_profit_usd": 6.65,
+        "net_profit_pct": 0.6649,
+        "daily_change_usd": -2.1,
+        "daily_change_pct": -0.2083,
+        "total_fees_slippage_usd": 1.25,
+        "days_elapsed": 24
+      },
+      "trades": [
+        {
+          "date": "2026-11-27",
+          "ticker": "ABT",
+          "side": "sell",
+          "shares": 0.051521,
+          "price": 108.12,
+          "notional_usd": 5.57,
+          "archetype": "healthcare",
+          "conviction_p": 0.5483594237718361,
+          "reason": "rebalance_target",
+          "decision_locked_at_utc": "2026-11-27T15:29:05.022740+00:00",
+          "slippage_bps": 5.0,
+          "fees_usd": 0.0
+        }
+      ],
+      "how_to_check": {
+        "headline": "How to check this is real",
+        "explanation": "Open each link below and compare the price on Yahoo Finance with the price written here. When they match, you are looking at real market prices. The 'locked at' time is the exact moment the paper decision was made.",
+        "positions": [
+          {
+            "ticker": "ABBV",
+            "yahoo_url": "https://finance.yahoo.com/quote/ABBV",
+            "decision_locked_at_utc": "2026-11-27T15:29:05.022740+00:00",
+            "entry_price": 288.59,
+            "current_price": 292.22
+          },
+          {
+            "ticker": "ABT",
+            "yahoo_url": "https://finance.yahoo.com/quote/ABT",
+            "decision_locked_at_utc": "2026-11-27T15:29:05.022740+00:00",
+            "entry_price": 103.37,
+            "current_price": 108.17
+          }
+        ]
+      },
+      "positions": [
+        {
+          "ticker": "ABBV",
+          "shares": 0.3991002852913114,
+          "entry_price": 288.59423721313476,
+          "current_price": 292.2200012207031,
+          "cost_basis_usd": 115.18,
+          "current_value_usd": 116.63,
+          "unrealized_pnl_usd": 1.45,
+          "unrealized_pnl_pct": 1.2564,
+          "archetype": "healthcare",
+          "entry_session": "2026-11-23",
+          "decision_locked_at_utc": "2026-11-27T15:29:05.022740+00:00",
+          "yahoo_url": "https://finance.yahoo.com/quote/ABBV"
+        },
+        {
+          "ticker": "ABT",
+          "shares": 1.1093391470739684,
+          "entry_price": 103.37165969467162,
+          "current_price": 108.16999816894531,
+          "cost_basis_usd": 114.67,
+          "current_value_usd": 120.0,
+          "unrealized_pnl_usd": 5.32,
+          "unrealized_pnl_pct": 4.6418,
+          "archetype": "healthcare",
+          "entry_session": "2026-11-23",
+          "decision_locked_at_utc": "2026-11-27T15:29:05.022740+00:00",
           "yahoo_url": "https://finance.yahoo.com/quote/ABT"
         }
       ]
