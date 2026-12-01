@@ -1,6 +1,6 @@
 {
-  "session": "2026-11-30",
-  "data_as_of": "2026-11-30",
+  "session": "2026-12-01",
+  "data_as_of": "2026-12-01",
   "stale_days": 0,
   "source": "live_latest_session",
   "capital": 1000.0,
@@ -9,8 +9,8 @@
     {
       "ticker": "ABBV",
       "archetype": "healthcare",
-      "conviction": 0.5739008729054538,
-      "conviction_p": 0.5739008729054538,
+      "conviction": 0.5752627854112917,
+      "conviction_p": 0.5752627854112917,
       "edge_bps": 124.3,
       "target_usd": 120.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ABBV"
@@ -18,8 +18,8 @@
     {
       "ticker": "ABT",
       "archetype": "healthcare",
-      "conviction": 0.5598747548852419,
-      "conviction_p": 0.5598747548852419,
+      "conviction": 0.5550061161165838,
+      "conviction_p": 0.5550061161165838,
       "edge_bps": 119.2,
       "target_usd": 120.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ABT"
@@ -27,26 +27,26 @@
     {
       "ticker": "ADBE",
       "archetype": "technology",
-      "conviction": 0.5362916826869002,
-      "conviction_p": 0.5362916826869002,
-      "edge_bps": 51.1,
+      "conviction": 0.5396434155532158,
+      "conviction_p": 0.5396434155532158,
+      "edge_bps": 48.6,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ADBE"
     },
     {
       "ticker": "AAPL",
       "archetype": "technology",
-      "conviction": 0.5326120156302329,
-      "conviction_p": 0.5326120156302329,
-      "edge_bps": 48.6,
+      "conviction": 0.5328636958531664,
+      "conviction_p": 0.5328636958531664,
+      "edge_bps": 21.6,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "ticker": "ALGT",
       "archetype": "industrials",
-      "conviction": 0.5338198168968886,
-      "conviction_p": 0.5338198168968886,
+      "conviction": 0.5352642287075051,
+      "conviction_p": 0.5352642287075051,
       "edge_bps": 20.9,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ALGT"
@@ -54,17 +54,17 @@
     {
       "ticker": "ADNT",
       "archetype": "industrials",
-      "conviction": 0.5237260180137243,
-      "conviction_p": 0.5237260180137243,
-      "edge_bps": 18.6,
+      "conviction": 0.5230476892399353,
+      "conviction_p": 0.5230476892399353,
+      "edge_bps": 17.4,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ADNT"
     },
     {
       "ticker": "AEP",
       "archetype": "utilities",
-      "conviction": 0.5272250910806879,
-      "conviction_p": 0.5272250910806879,
+      "conviction": 0.5273945159456362,
+      "conviction_p": 0.5273945159456362,
       "edge_bps": 21.2,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/AEP"
@@ -72,8 +72,8 @@
     {
       "ticker": "AFGE",
       "archetype": "financials",
-      "conviction": 0.516318157517814,
-      "conviction_p": 0.516318157517814,
+      "conviction": 0.5167258648721329,
+      "conviction_p": 0.5167258648721329,
       "edge_bps": 0.0,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/AFGE"
@@ -81,8 +81,8 @@
     {
       "ticker": "AGO",
       "archetype": "financials",
-      "conviction": 0.5285855147702063,
-      "conviction_p": 0.5285855147702063,
+      "conviction": 0.5297008694791495,
+      "conviction_p": 0.5297008694791495,
       "edge_bps": 0.0,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/AGO"
@@ -90,9 +90,9 @@
     {
       "ticker": "ALTG",
       "archetype": "consumer",
-      "conviction": 0.4964332935870106,
-      "conviction_p": 0.4964332935870106,
-      "edge_bps": 8.1,
+      "conviction": 0.4941278495300977,
+      "conviction_p": 0.4941278495300977,
+      "edge_bps": 1.5,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ALTG"
     }
