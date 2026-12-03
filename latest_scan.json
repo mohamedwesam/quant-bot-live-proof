@@ -1,6 +1,6 @@
 {
-  "session": "2026-12-02",
-  "data_as_of": "2026-12-02",
+  "session": "2026-12-03",
+  "data_as_of": "2026-12-03",
   "stale_days": 0,
   "source": "live_latest_session",
   "capital": 1000.0,
@@ -9,71 +9,80 @@
     {
       "ticker": "ABBV",
       "archetype": "healthcare",
-      "conviction": 0.5766391752047983,
-      "conviction_p": 0.5766391752047983,
-      "edge_bps": 124.9,
+      "conviction": 0.5790061345877713,
+      "conviction_p": 0.5790061345877713,
+      "edge_bps": 124.7,
       "target_usd": 120.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ABBV"
     },
     {
       "ticker": "ABT",
       "archetype": "healthcare",
-      "conviction": 0.5472542632582166,
-      "conviction_p": 0.5472542632582166,
-      "edge_bps": 118.6,
+      "conviction": 0.5487419803168024,
+      "conviction_p": 0.5487419803168024,
+      "edge_bps": 118.8,
       "target_usd": 120.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ABT"
     },
     {
       "ticker": "ADBE",
       "archetype": "technology",
-      "conviction": 0.5387194794922342,
-      "conviction_p": 0.5387194794922342,
-      "edge_bps": 49.8,
+      "conviction": 0.5429656492116447,
+      "conviction_p": 0.5429656492116447,
+      "edge_bps": 50.2,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ADBE"
     },
     {
       "ticker": "AAPL",
       "archetype": "technology",
-      "conviction": 0.5325091551169825,
-      "conviction_p": 0.5325091551169825,
-      "edge_bps": 46.9,
+      "conviction": 0.5294847421820135,
+      "conviction_p": 0.5294847421820135,
+      "edge_bps": 47.4,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "ticker": "ADNT",
       "archetype": "industrials",
-      "conviction": 0.5243206181017237,
-      "conviction_p": 0.5243206181017237,
-      "edge_bps": 16.8,
+      "conviction": 0.5227420529715086,
+      "conviction_p": 0.5227420529715086,
+      "edge_bps": 18.6,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ADNT"
     },
     {
       "ticker": "ALGT",
       "archetype": "industrials",
-      "conviction": 0.5216920880912678,
-      "conviction_p": 0.5216920880912678,
-      "edge_bps": 16.5,
+      "conviction": 0.5139951073444337,
+      "conviction_p": 0.5139951073444337,
+      "edge_bps": 17.3,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ALGT"
     },
     {
       "ticker": "AEP",
       "archetype": "utilities",
-      "conviction": 0.5268489030152813,
-      "conviction_p": 0.5268489030152813,
-      "edge_bps": 18.3,
+      "conviction": 0.522071747914771,
+      "conviction_p": 0.522071747914771,
+      "edge_bps": 20.8,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/AEP"
     },
     {
+      "ticker": "AFGE",
+      "archetype": "financials",
+      "conviction": 0.518761238990753,
+      "conviction_p": 0.518761238990753,
+      "edge_bps": 0.0,
+      "target_usd": 0.0,
+      "yahoo_url": "https://finance.yahoo.com/quote/AFGE"
+    },
+    {
       "ticker": "AGO",
       "archetype": "financials",
-      "conviction": 0.5097691937189445,
-      "conviction_p": 0.5097691937189445,
+      "conviction": 0.517197177956562,
+      "conviction_p": 0.517197177956562,
       "edge_bps": 0.0,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/AGO"
@@ -81,20 +90,11 @@
     {
       "ticker": "ALTG",
       "archetype": "consumer",
-      "conviction": 0.49117906028628233,
-      "conviction_p": 0.49117906028628233,
-      "edge_bps": 1.6,
+      "conviction": 0.4973601450509501,
+      "conviction_p": 0.4973601450509501,
+      "edge_bps": 8.4,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ALTG"
-    },
-    {
-      "ticker": "AGIG",
-      "archetype": "energy_materials",
-      "conviction": 0.43373043153367785,
-      "conviction_p": 0.43373043153367785,
-      "edge_bps": -3.2,
-      "target_usd": 0.0,
-      "yahoo_url": "https://finance.yahoo.com/quote/AGIG"
     }
   ]
 }
