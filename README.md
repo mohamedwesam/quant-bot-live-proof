@@ -1,6 +1,6 @@
 # 📄 Quant Bot — Public Paper-Trading Proof
 
-_Last refreshed: 2026-12-03T15:26:07.000845+00:00 · published from `quant-bot-live-proof`._
+_Last refreshed: 2026-12-04T14:58:36.025572+00:00 · published from `quant-bot-live-proof`._
 
 ---
 
@@ -8,38 +8,38 @@ _Last refreshed: 2026-12-03T15:26:07.000845+00:00 · published from `quant-bot-l
 
 | Metric | Value |
 | --- | ---: |
-| Wallet value (started at $1,000.00) | **$996.48** |
-| Total return | **-0.35%** |
-| Profit / loss | $-3.52 |
+| Wallet value (started at $1,000.00) | **$999.51** |
+| Total return | **-0.05%** |
+| Profit / loss | $-0.49 |
 | Cash on hand | $756.48 |
-| Invested in stocks | $239.99 |
+| Invested in stocks | $243.03 |
 | Fees + slippage paid | $1.25 |
-| Days tracked | 28 |
+| Days tracked | 29 |
 | Started | 2026-10-21 |
 
 ## Today's positions
 
 | Ticker | Sector | Shares | Paid | Now | Value | P&L | Verify |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| **ABBV** | healthcare | 0.4196 | $288.47 | $285.98 | $120.00 | -0.86% | [Yahoo](https://finance.yahoo.com/quote/ABBV) |
-| **ABT** | healthcare | 1.1851 | $103.24 | $101.25 | $120.00 | -1.93% | [Yahoo](https://finance.yahoo.com/quote/ABT) |
+| **ABBV** | healthcare | 0.4196 | $288.47 | $286.32 | $120.14 | -0.75% | [Yahoo](https://finance.yahoo.com/quote/ABBV) |
+| **ABT** | healthcare | 1.1851 | $103.24 | $103.69 | $122.89 | +0.44% | [Yahoo](https://finance.yahoo.com/quote/ABT) |
 
 ## Today's scan — diversified Top-10 candidates
 
-_Session 2026-12-03 (data as of 2026-12-03; source live_latest_session)._
+_Session 2026-12-04 (data as of 2026-12-04; source live_latest_session)._
 
 | # | Ticker | Sector | Conviction | Edge (bps) | Target | Verify |
 | ---: | --- | --- | ---: | ---: | ---: | --- |
-| 1 | **ABBV** | healthcare | 57.9% | 124.7 | $120.00 | [Yahoo](https://finance.yahoo.com/quote/ABBV) |
-| 2 | **ABT** | healthcare | 54.9% | 118.8 | $120.00 | [Yahoo](https://finance.yahoo.com/quote/ABT) |
-| 3 | **ADBE** | technology | 54.3% | 50.2 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/ADBE) |
-| 4 | **AAPL** | technology | 52.9% | 47.4 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AAPL) |
-| 5 | **ADNT** | industrials | 52.3% | 18.6 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/ADNT) |
-| 6 | **ALGT** | industrials | 51.4% | 17.3 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/ALGT) |
-| 7 | **AEP** | utilities | 52.2% | 20.8 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AEP) |
-| 8 | **AFGE** | financials | 51.9% | 0.0 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AFGE) |
-| 9 | **AGO** | financials | 51.7% | 0.0 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AGO) |
-| 10 | **ALTG** | consumer | 49.7% | 8.4 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/ALTG) |
+| 1 | **ABBV** | healthcare | 57.5% | 124.7 | $120.00 | [Yahoo](https://finance.yahoo.com/quote/ABBV) |
+| 2 | **ABT** | healthcare | 56.0% | 118.8 | $120.00 | [Yahoo](https://finance.yahoo.com/quote/ABT) |
+| 3 | **ADBE** | technology | 53.9% | 53.0 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/ADBE) |
+| 4 | **AAPL** | technology | 53.1% | 50.2 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AAPL) |
+| 5 | **ALGT** | industrials | 52.9% | 20.0 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/ALGT) |
+| 6 | **AEP** | utilities | 52.3% | 20.3 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AEP) |
+| 7 | **ADNT** | industrials | 51.3% | 17.1 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/ADNT) |
+| 8 | **AFGE** | financials | 51.8% | 0.0 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AFGE) |
+| 9 | **AGO** | financials | 52.4% | 0.0 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AGO) |
+| 10 | **ALTG** | consumer | 48.0% | 1.5 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/ALTG) |
 
 ## Out-of-sample simulation
 
@@ -207,14 +207,20 @@ _Session 2026-12-03 (data as of 2026-12-03; source live_latest_session)._
 - Held 1.1093 shares of ABT — you paid $103.37 each and they are now $106.86 each, so you are up $3.87.
 
 #### 2026-12-03 — day 28
-**Day 28 — Dec 3, 2026: Your $1,000.00 budget is now $996.48 (-$3.52 / -0.35%).**
+**Day 28 — Dec 3, 2026: Your $1,000.00 budget is now $997.12 (-$2.88 / -0.29%).**
 - Bought 0.0205 shares ($5.87) of ABBV (healthcare) at $286.12 because AI conviction is 57.9%.
 - Bought 0.0758 shares ($7.68) of ABT (healthcare) at $101.30 because AI conviction is 54.9%.
+
+#### 2026-12-04 — day 29
+**Day 29 — Dec 4, 2026: Your $1,000.00 budget is now $999.51 (-$0.49 / -0.05%).**
+- Held 0.4196 shares of ABBV — you paid $288.47 each and they are now $286.32 each, so you are down $0.90.
+- Held 1.1851 shares of ABT — you paid $103.24 each and they are now $103.69 each, so you are up $0.53.
 
 ## Daily archive — one immutable file per session
 
 | Date | Wallet value | Return | Snapshot |
 | --- | ---: | ---: | --- |
+| 2026-12-04 | $999.51 | -0.05% | [2026-12-04.json](daily/2026-12-04.json) |
 | 2026-12-03 | $996.48 | -0.35% | [2026-12-03.json](daily/2026-12-03.json) |
 | 2026-12-02 | $1,002.62 | +0.26% | [2026-12-02.json](daily/2026-12-02.json) |
 | 2026-12-01 | $1,004.07 | +0.41% | [2026-12-01.json](daily/2026-12-01.json) |
