@@ -1,6 +1,6 @@
 {
-  "session": "2026-12-04",
-  "data_as_of": "2026-12-04",
+  "session": "2026-12-07",
+  "data_as_of": "2026-12-07",
   "stale_days": 0,
   "source": "live_latest_session",
   "capital": 1000.0,
@@ -9,71 +9,71 @@
     {
       "ticker": "ABBV",
       "archetype": "healthcare",
-      "conviction": 0.5752309253898482,
-      "conviction_p": 0.5752309253898482,
-      "edge_bps": 124.7,
+      "conviction": 0.5726869862211688,
+      "conviction_p": 0.5726869862211688,
+      "edge_bps": 124.6,
       "target_usd": 120.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ABBV"
     },
     {
       "ticker": "ABT",
       "archetype": "healthcare",
-      "conviction": 0.5603508099626621,
-      "conviction_p": 0.5603508099626621,
-      "edge_bps": 118.8,
+      "conviction": 0.5603994531758734,
+      "conviction_p": 0.5603994531758734,
+      "edge_bps": 118.9,
       "target_usd": 120.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ABT"
     },
     {
       "ticker": "ADBE",
       "archetype": "technology",
-      "conviction": 0.5390411594767894,
-      "conviction_p": 0.5390411594767894,
-      "edge_bps": 53.0,
+      "conviction": 0.5342088274174381,
+      "conviction_p": 0.5342088274174381,
+      "edge_bps": 50.5,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ADBE"
     },
     {
       "ticker": "AAPL",
       "archetype": "technology",
-      "conviction": 0.5308281289869118,
-      "conviction_p": 0.5308281289869118,
-      "edge_bps": 50.2,
+      "conviction": 0.5279637815669999,
+      "conviction_p": 0.5279637815669999,
+      "edge_bps": 47.8,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "ticker": "ALGT",
       "archetype": "industrials",
-      "conviction": 0.5294846506617358,
-      "conviction_p": 0.5294846506617358,
-      "edge_bps": 20.0,
+      "conviction": 0.5294570187696863,
+      "conviction_p": 0.5294570187696863,
+      "edge_bps": 20.3,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ALGT"
     },
     {
-      "ticker": "AEP",
-      "archetype": "utilities",
-      "conviction": 0.5231510759034017,
-      "conviction_p": 0.5231510759034017,
-      "edge_bps": 20.3,
-      "target_usd": 0.0,
-      "yahoo_url": "https://finance.yahoo.com/quote/AEP"
-    },
-    {
       "ticker": "ADNT",
       "archetype": "industrials",
-      "conviction": 0.5126765720451522,
-      "conviction_p": 0.5126765720451522,
-      "edge_bps": 17.1,
+      "conviction": 0.5166793373677141,
+      "conviction_p": 0.5166793373677141,
+      "edge_bps": 17.8,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ADNT"
     },
     {
+      "ticker": "AEP",
+      "archetype": "utilities",
+      "conviction": 0.5214893226294874,
+      "conviction_p": 0.5214893226294874,
+      "edge_bps": 21.5,
+      "target_usd": 0.0,
+      "yahoo_url": "https://finance.yahoo.com/quote/AEP"
+    },
+    {
       "ticker": "AFGE",
       "archetype": "financials",
-      "conviction": 0.5177164762260235,
-      "conviction_p": 0.5177164762260235,
+      "conviction": 0.5216264045807513,
+      "conviction_p": 0.5216264045807513,
       "edge_bps": 0.0,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/AFGE"
@@ -81,8 +81,8 @@
     {
       "ticker": "AGO",
       "archetype": "financials",
-      "conviction": 0.5236174192044742,
-      "conviction_p": 0.5236174192044742,
+      "conviction": 0.52483114257859,
+      "conviction_p": 0.52483114257859,
       "edge_bps": 0.0,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/AGO"
@@ -90,9 +90,9 @@
     {
       "ticker": "ALTG",
       "archetype": "consumer",
-      "conviction": 0.4800212474353492,
-      "conviction_p": 0.4800212474353492,
-      "edge_bps": 1.5,
+      "conviction": 0.48849264288899646,
+      "conviction_p": 0.48849264288899646,
+      "edge_bps": 1.6,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/ALTG"
     }
