@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T14:33:16.907909+00:00",
+  "updated_at": "2026-12-12T01:58:23.537030+00:00",
   "is_simulation": true,
   "reports": [
     {
@@ -2936,21 +2936,21 @@
       "date": "2026-12-10",
       "day": 33,
       "is_simulation": true,
-      "headline": "Day 33 \u2014 Dec 10, 2026: Your $1,000.00 budget is now $1,005.19 (+$5.19 / +0.52%).",
+      "headline": "Day 33 \u2014 Dec 10, 2026: Your $1,000.00 budget is now $1,007.72 (+$7.72 / +0.77%).",
       "bullets": [
         "Sold 1.1292 shares ($121.17) of ABT at $107.31 \u2014 it left the list of names the AI wants to own.",
         "Bought 0.5993 shares ($120.00) of ADBE (technology) at $200.23 because AI conviction is 53.8%.",
-        "Held 0.4196 shares of ABBV \u2014 you paid $288.47 each and they are now $289.92 each, so you are up $0.61."
+        "Held 0.4196 shares of ABBV \u2014 you paid $288.47 each and they are now $290.42 each, so you are up $0.82."
       ],
       "summary": {
         "initial_budget_usd": 1000.0,
         "cash_usd": 763.59,
-        "invested_usd": 241.59,
-        "total_equity_usd": 1005.19,
-        "net_profit_usd": 5.19,
-        "net_profit_pct": 0.5187,
-        "daily_change_usd": 2.09,
-        "daily_change_pct": 0.2081,
+        "invested_usd": 244.13,
+        "total_equity_usd": 1007.72,
+        "net_profit_usd": 7.72,
+        "net_profit_pct": 0.7724,
+        "daily_change_usd": 4.62,
+        "daily_change_pct": 0.4609,
         "total_fees_slippage_usd": 1.38,
         "days_elapsed": 33
       },
@@ -2993,14 +2993,14 @@
             "yahoo_url": "https://finance.yahoo.com/quote/ABBV",
             "decision_locked_at_utc": "2026-12-10T14:33:16.865913+00:00",
             "entry_price": 288.47,
-            "current_price": 289.92
+            "current_price": 290.42
           },
           {
             "ticker": "ADBE",
             "yahoo_url": "https://finance.yahoo.com/quote/ADBE",
             "decision_locked_at_utc": "2026-12-10T14:33:16.865913+00:00",
             "entry_price": 200.23,
-            "current_price": 200.12
+            "current_price": 204.01
           }
         ]
       },
@@ -3009,11 +3009,11 @@
           "ticker": "ABBV",
           "shares": 0.4195994971946275,
           "entry_price": 288.4735068612098,
-          "current_price": 289.92498779296875,
+          "current_price": 290.42498779296875,
           "cost_basis_usd": 121.04,
-          "current_value_usd": 121.65,
-          "unrealized_pnl_usd": 0.61,
-          "unrealized_pnl_pct": 0.5032,
+          "current_value_usd": 121.86,
+          "unrealized_pnl_usd": 0.82,
+          "unrealized_pnl_pct": 0.6765,
           "archetype": "healthcare",
           "entry_session": "2026-11-23",
           "decision_locked_at_utc": "2026-12-10T14:33:16.865913+00:00",
@@ -3023,17 +3023,75 @@
           "ticker": "ADBE",
           "shares": 0.5993255714428858,
           "entry_price": 200.22506249999998,
-          "current_price": 200.125,
+          "current_price": 204.01499938964844,
           "cost_basis_usd": 120.0,
-          "current_value_usd": 119.94,
-          "unrealized_pnl_usd": -0.06,
-          "unrealized_pnl_pct": -0.05,
+          "current_value_usd": 122.27,
+          "unrealized_pnl_usd": 2.27,
+          "unrealized_pnl_pct": 1.8928,
           "archetype": "technology",
           "entry_session": "2026-12-10",
           "decision_locked_at_utc": "2026-12-10T14:33:16.865913+00:00",
           "yahoo_url": "https://finance.yahoo.com/quote/ADBE"
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "day": 34,
+      "is_simulation": true,
+      "headline": "Day 34 \u2014 Dec 11, 2026: Your $1,000.00 budget is now $1,005.07 (+$5.07 / +0.51%).",
+      "bullets": [
+        "Sold 0.4196 shares ($121.59) of ABBV at $289.78 \u2014 it left the list of names the AI wants to own.",
+        "Sold 0.5993 shares ($119.88) of ADBE at $200.02 \u2014 it left the list of names the AI wants to own."
+      ],
+      "summary": {
+        "initial_budget_usd": 1000.0,
+        "cash_usd": 1005.07,
+        "invested_usd": 0,
+        "total_equity_usd": 1005.07,
+        "net_profit_usd": 5.07,
+        "net_profit_pct": 0.5066,
+        "daily_change_usd": -2.65,
+        "daily_change_pct": -0.2633,
+        "total_fees_slippage_usd": 1.5,
+        "days_elapsed": 34
+      },
+      "trades": [
+        {
+          "date": "2026-12-11",
+          "ticker": "ABBV",
+          "side": "sell",
+          "shares": 0.419599,
+          "price": 289.78,
+          "notional_usd": 121.59,
+          "archetype": null,
+          "conviction_p": 0.0,
+          "reason": "rebalance_exit",
+          "decision_locked_at_utc": "2026-12-12T01:58:23.490651+00:00",
+          "slippage_bps": 5.0,
+          "fees_usd": 0.06
+        },
+        {
+          "date": "2026-12-11",
+          "ticker": "ADBE",
+          "side": "sell",
+          "shares": 0.599326,
+          "price": 200.02,
+          "notional_usd": 119.88,
+          "archetype": null,
+          "conviction_p": 0.0,
+          "reason": "rebalance_exit",
+          "decision_locked_at_utc": "2026-12-12T01:58:23.490651+00:00",
+          "slippage_bps": 5.0,
+          "fees_usd": 0.06
+        }
+      ],
+      "how_to_check": {
+        "headline": "How to check this is real",
+        "explanation": "Open each link below and compare the price on Yahoo Finance with the price written here. When they match, you are looking at real market prices. The 'locked at' time is the exact moment the paper decision was made.",
+        "positions": []
+      },
+      "positions": []
     }
   ]
 }
