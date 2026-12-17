@@ -1,6 +1,6 @@
 # 📄 Quant Bot — Public Paper-Trading Proof
 
-_Last refreshed: 2026-12-15T15:32:33.204697+00:00 · published from `quant-bot-live-proof`._
+_Last refreshed: 2026-12-17T01:58:12.865000+00:00 · published from `quant-bot-live-proof`._
 
 ---
 
@@ -8,38 +8,26 @@ _Last refreshed: 2026-12-15T15:32:33.204697+00:00 · published from `quant-bot-l
 
 | Metric | Value |
 | --- | ---: |
-| Wallet value (started at $1,000.00) | **$999.98** |
-| Total return | **-0.00%** |
-| Profit / loss | $-0.02 |
-| Cash on hand | $765.07 |
-| Invested in stocks | $234.92 |
-| Fees + slippage paid | $1.62 |
-| Days tracked | 36 |
+| Wallet value (started at $1,000.00) | **$999.86** |
+| Total return | **-0.01%** |
+| Profit / loss | $-0.14 |
+| Cash on hand | $999.86 |
+| Invested in stocks | $0.00 |
+| Fees + slippage paid | $1.73 |
+| Days tracked | 37 |
 | Started | 2026-10-21 |
 
 ## Today's positions
 
-| Ticker | Sector | Shares | Paid | Now | Value | P&L | Verify |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| **ABBV** | healthcare | 0.4128 | $290.71 | $284.28 | $117.35 | -2.21% | [Yahoo](https://finance.yahoo.com/quote/ABBV) |
-| **ABT** | healthcare | 1.1432 | $104.97 | $102.85 | $117.57 | -2.03% | [Yahoo](https://finance.yahoo.com/quote/ABT) |
+_No open positions yet._
 
 ## Today's scan — diversified Top-10 candidates
 
-_Session 2026-12-15 (data as of 2026-12-15; source live_latest_session)._
+_Session 2026-12-16 (data as of 2026-12-16; source live_latest_session)._
 
 | # | Ticker | Sector | Conviction | Edge (bps) | Target | Verify |
 | ---: | --- | --- | ---: | ---: | ---: | --- |
-| 1 | **ABBV** | healthcare | 57.0% | 124.5 | $120.00 | [Yahoo](https://finance.yahoo.com/quote/ABBV) |
-| 2 | **ABT** | healthcare | 55.6% | 119.1 | $120.00 | [Yahoo](https://finance.yahoo.com/quote/ABT) |
-| 3 | **ADBE** | technology | 53.6% | 50.8 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/ADBE) |
-| 4 | **AAPL** | technology | 53.2% | 48.3 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AAPL) |
-| 5 | **ADNT** | industrials | 51.7% | 17.0 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/ADNT) |
-| 6 | **AEP** | utilities | 52.3% | 20.6 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AEP) |
-| 7 | **AFGE** | financials | 52.3% | 0.0 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AFGE) |
-| 8 | **AGO** | financials | 52.0% | 0.0 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AGO) |
-| 9 | **ACMR** | industrials | 49.0% | 19.0 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/ACMR) |
-| 10 | **ALTG** | consumer | 49.0% | 1.6 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/ALTG) |
+| 1 | **AFGE** | financials | 49.5% | 5.4 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AFGE) |
 
 ## Out-of-sample simulation
 
@@ -248,14 +236,20 @@ _Session 2026-12-15 (data as of 2026-12-15; source live_latest_session)._
 - Bought 1.1432 shares ($120.00) of ABT (healthcare) at $104.97 because AI conviction is 55.8%.
 
 #### 2026-12-15 — day 36
-**Day 36 — Dec 15, 2026: Your $1,000.00 budget is now $999.98 (-$0.02 / -0.00%).**
-- Held 0.4128 shares of ABBV — you paid $290.71 each and they are now $284.28 each, so you are down $2.65.
-- Held 1.1432 shares of ABT — you paid $104.97 each and they are now $102.85 each, so you are down $2.43.
+**Day 36 — Dec 15, 2026: Your $1,000.00 budget is now $999.11 (-$0.89 / -0.09%).**
+- Held 0.4128 shares of ABBV — you paid $290.71 each and they are now $280.49 each, so you are down $4.22.
+- Held 1.1432 shares of ABT — you paid $104.97 each and they are now $103.45 each, so you are down $1.74.
+
+#### 2026-12-16 — day 37
+**Day 37 — Dec 16, 2026: Your $1,000.00 budget is now $999.86 (-$0.14 / -0.01%).**
+- Sold 0.4128 shares ($117.29) of ABBV at $284.14 — it left the list of names the AI wants to own.
+- Sold 1.1432 shares ($117.51) of ABT at $102.79 — it left the list of names the AI wants to own.
 
 ## Daily archive — one immutable file per session
 
 | Date | Wallet value | Return | Snapshot |
 | --- | ---: | ---: | --- |
+| 2026-12-16 | $999.86 | -0.01% | [2026-12-16.json](daily/2026-12-16.json) |
 | 2026-12-15 | $999.98 | -0.00% | [2026-12-15.json](daily/2026-12-15.json) |
 | 2026-12-14 | $1,004.95 | +0.49% | [2026-12-14.json](daily/2026-12-14.json) |
 | 2026-12-11 | $1,005.07 | +0.51% | [2026-12-11.json](daily/2026-12-11.json) |
