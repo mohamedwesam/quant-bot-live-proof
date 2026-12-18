@@ -1,6 +1,6 @@
 # 📄 Quant Bot — Public Paper-Trading Proof
 
-_Last refreshed: 2026-12-17T01:58:12.865000+00:00 · published from `quant-bot-live-proof`._
+_Last refreshed: 2026-12-18T02:09:56.931847+00:00 · published from `quant-bot-live-proof`._
 
 ---
 
@@ -14,7 +14,7 @@ _Last refreshed: 2026-12-17T01:58:12.865000+00:00 · published from `quant-bot-l
 | Cash on hand | $999.86 |
 | Invested in stocks | $0.00 |
 | Fees + slippage paid | $1.73 |
-| Days tracked | 37 |
+| Days tracked | 38 |
 | Started | 2026-10-21 |
 
 ## Today's positions
@@ -23,11 +23,11 @@ _No open positions yet._
 
 ## Today's scan — diversified Top-10 candidates
 
-_Session 2026-12-16 (data as of 2026-12-16; source live_latest_session)._
+_Session 2026-12-17 (data as of 2026-12-17; source live_latest_session)._
 
 | # | Ticker | Sector | Conviction | Edge (bps) | Target | Verify |
 | ---: | --- | --- | ---: | ---: | ---: | --- |
-| 1 | **AFGE** | financials | 49.5% | 5.4 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AFGE) |
+| 1 | **AFGE** | financials | 49.3% | 5.4 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AFGE) |
 
 ## Out-of-sample simulation
 
@@ -245,10 +245,14 @@ _Session 2026-12-16 (data as of 2026-12-16; source live_latest_session)._
 - Sold 0.4128 shares ($117.29) of ABBV at $284.14 — it left the list of names the AI wants to own.
 - Sold 1.1432 shares ($117.51) of ABT at $102.79 — it left the list of names the AI wants to own.
 
+#### 2026-12-17 — day 38
+**Day 38 — Dec 17, 2026: Your $1,000.00 budget is now $999.86 (-$0.14 / -0.01%).**
+
 ## Daily archive — one immutable file per session
 
 | Date | Wallet value | Return | Snapshot |
 | --- | ---: | ---: | --- |
+| 2026-12-17 | $999.86 | -0.01% | [2026-12-17.json](daily/2026-12-17.json) |
 | 2026-12-16 | $999.86 | -0.01% | [2026-12-16.json](daily/2026-12-16.json) |
 | 2026-12-15 | $999.98 | -0.00% | [2026-12-15.json](daily/2026-12-15.json) |
 | 2026-12-14 | $1,004.95 | +0.49% | [2026-12-14.json](daily/2026-12-14.json) |

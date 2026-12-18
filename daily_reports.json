@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:58:12.805723+00:00",
+  "updated_at": "2026-12-18T02:09:56.922835+00:00",
   "is_simulation": true,
   "reports": [
     {
@@ -3283,9 +3283,9 @@
         "invested_usd": 0,
         "total_equity_usd": 999.86,
         "net_profit_usd": -0.14,
-        "net_profit_pct": -0.0135,
+        "net_profit_pct": -0.014,
         "daily_change_usd": 0.75,
-        "daily_change_pct": 0.0755,
+        "daily_change_pct": 0.0751,
         "total_fees_slippage_usd": 1.73,
         "days_elapsed": 37
       },
@@ -3319,6 +3319,32 @@
           "fees_usd": 0.06
         }
       ],
+      "how_to_check": {
+        "headline": "How to check this is real",
+        "explanation": "Open each link below and compare the price on Yahoo Finance with the price written here. When they match, you are looking at real market prices. The 'locked at' time is the exact moment the paper decision was made.",
+        "positions": []
+      },
+      "positions": []
+    },
+    {
+      "date": "2026-12-17",
+      "day": 38,
+      "is_simulation": true,
+      "headline": "Day 38 \u2014 Dec 17, 2026: Your $1,000.00 budget is now $999.86 (-$0.14 / -0.01%).",
+      "bullets": [],
+      "summary": {
+        "initial_budget_usd": 1000.0,
+        "cash_usd": 999.86,
+        "invested_usd": 0,
+        "total_equity_usd": 999.86,
+        "net_profit_usd": -0.14,
+        "net_profit_pct": -0.0135,
+        "daily_change_usd": 0.0,
+        "daily_change_pct": 0.0005,
+        "total_fees_slippage_usd": 1.73,
+        "days_elapsed": 38
+      },
+      "trades": [],
       "how_to_check": {
         "headline": "How to check this is real",
         "explanation": "Open each link below and compare the price on Yahoo Finance with the price written here. When they match, you are looking at real market prices. The 'locked at' time is the exact moment the paper decision was made.",

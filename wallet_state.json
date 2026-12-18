@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T01:58:12.743677+00:00",
+  "updated_at": "2026-12-18T02:09:56.909766+00:00",
   "is_simulation": true,
   "initial_budget_usd": 1000.0,
   "start_date": "2026-10-21",
-  "days_elapsed": 37,
+  "days_elapsed": 38,
   "cash_balance_usd": 999.86,
   "invested_market_value_usd": 0,
   "total_equity_usd": 999.86,
@@ -12,7 +12,7 @@
   "total_fees_slippage_usd": 1.73,
   "benchmark_spy_start_price": null,
   "benchmark_spy_last_price": null,
-  "last_evaluated_session": "2026-12-16",
+  "last_evaluated_session": "2026-12-17",
   "positions": [],
   "snapshots": [
     {
@@ -417,40 +417,22 @@
       "cash_usd": 999.86,
       "invested_usd": 0,
       "daily_change_usd": 0.75,
-      "daily_change_pct": 0.0755,
+      "daily_change_pct": 0.0751,
+      "benchmark_spy_eq_usd": 1000.0,
+      "net_profit_usd": -0.14,
+      "net_profit_pct": -0.014
+    },
+    {
+      "date": "2026-12-17",
+      "total_equity_usd": 999.86,
+      "cash_usd": 999.86,
+      "invested_usd": 0,
+      "daily_change_usd": 0.0,
+      "daily_change_pct": 0.0005,
       "benchmark_spy_eq_usd": 1000.0,
       "net_profit_usd": -0.14,
       "net_profit_pct": -0.0135
     }
   ],
-  "trades": [
-    {
-      "date": "2026-12-16",
-      "ticker": "ABBV",
-      "side": "sell",
-      "shares": 0.412789,
-      "price": 284.14,
-      "notional_usd": 117.29,
-      "archetype": null,
-      "conviction_p": 0.0,
-      "reason": "rebalance_exit",
-      "decision_locked_at_utc": "2026-12-17T01:58:12.684415+00:00",
-      "slippage_bps": 5.0,
-      "fees_usd": 0.06
-    },
-    {
-      "date": "2026-12-16",
-      "ticker": "ABT",
-      "side": "sell",
-      "shares": 1.143157,
-      "price": 102.79,
-      "notional_usd": 117.51,
-      "archetype": null,
-      "conviction_p": 0.0,
-      "reason": "rebalance_exit",
-      "decision_locked_at_utc": "2026-12-17T01:58:12.684415+00:00",
-      "slippage_bps": 5.0,
-      "fees_usd": 0.06
-    }
-  ]
+  "trades": []
 }

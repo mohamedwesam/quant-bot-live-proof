@@ -1,6 +1,6 @@
 {
-  "session": "2026-12-16",
-  "data_as_of": "2026-12-16",
+  "session": "2026-12-17",
+  "data_as_of": "2026-12-17",
   "stale_days": 1,
   "source": "live_latest_session",
   "capital": 1000.0,
@@ -9,8 +9,8 @@
     {
       "ticker": "AFGE",
       "archetype": "financials",
-      "conviction": 0.49488434046094226,
-      "conviction_p": 0.49488434046094226,
+      "conviction": 0.4933381196388176,
+      "conviction_p": 0.4933381196388176,
       "edge_bps": 5.4,
       "target_usd": 0.0,
       "yahoo_url": "https://finance.yahoo.com/quote/AFGE"
