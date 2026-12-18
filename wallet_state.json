@@ -1,19 +1,48 @@
 {
-  "updated_at": "2026-12-18T02:09:56.909766+00:00",
+  "updated_at": "2026-12-18T15:26:11.256631+00:00",
   "is_simulation": true,
   "initial_budget_usd": 1000.0,
   "start_date": "2026-10-21",
-  "days_elapsed": 38,
-  "cash_balance_usd": 999.86,
-  "invested_market_value_usd": 0,
-  "total_equity_usd": 999.86,
-  "net_profit_usd": -0.14,
-  "net_profit_pct": -0.0135,
-  "total_fees_slippage_usd": 1.73,
+  "days_elapsed": 39,
+  "cash_balance_usd": 759.86,
+  "invested_market_value_usd": 239.88,
+  "total_equity_usd": 999.74,
+  "net_profit_usd": -0.26,
+  "net_profit_pct": -0.0255,
+  "total_fees_slippage_usd": 1.85,
   "benchmark_spy_start_price": null,
   "benchmark_spy_last_price": null,
-  "last_evaluated_session": "2026-12-17",
-  "positions": [],
+  "last_evaluated_session": "2026-12-18",
+  "positions": [
+    {
+      "ticker": "ABBV",
+      "shares": 0.42098253979011324,
+      "entry_price": 285.0474512786865,
+      "current_price": 284.9049987792969,
+      "cost_basis_usd": 120.0,
+      "current_value_usd": 119.94,
+      "unrealized_pnl_usd": -0.06,
+      "unrealized_pnl_pct": -0.05,
+      "archetype": "healthcare",
+      "entry_session": "2026-12-18",
+      "decision_locked_at_utc": "2026-12-18T15:26:11.207022+00:00",
+      "yahoo_url": "https://finance.yahoo.com/quote/ABBV"
+    },
+    {
+      "ticker": "ABT",
+      "shares": 1.1420684995130035,
+      "entry_price": 105.07250664138793,
+      "current_price": 105.0199966430664,
+      "cost_basis_usd": 120.0,
+      "current_value_usd": 119.94,
+      "unrealized_pnl_usd": -0.06,
+      "unrealized_pnl_pct": -0.05,
+      "archetype": "healthcare",
+      "entry_session": "2026-12-18",
+      "decision_locked_at_utc": "2026-12-18T15:26:11.207022+00:00",
+      "yahoo_url": "https://finance.yahoo.com/quote/ABT"
+    }
+  ],
   "snapshots": [
     {
       "date": "2026-10-21",
@@ -428,11 +457,51 @@
       "cash_usd": 999.86,
       "invested_usd": 0,
       "daily_change_usd": 0.0,
-      "daily_change_pct": 0.0005,
+      "daily_change_pct": 0.0,
       "benchmark_spy_eq_usd": 1000.0,
       "net_profit_usd": -0.14,
-      "net_profit_pct": -0.0135
+      "net_profit_pct": -0.014
+    },
+    {
+      "date": "2026-12-18",
+      "total_equity_usd": 999.74,
+      "cash_usd": 759.86,
+      "invested_usd": 239.88,
+      "daily_change_usd": -0.12,
+      "daily_change_pct": -0.0115,
+      "benchmark_spy_eq_usd": 1000.0,
+      "net_profit_usd": -0.26,
+      "net_profit_pct": -0.0255
     }
   ],
-  "trades": []
+  "trades": [
+    {
+      "date": "2026-12-18",
+      "ticker": "ABBV",
+      "side": "buy",
+      "shares": 0.420983,
+      "price": 285.05,
+      "notional_usd": 120.0,
+      "archetype": "healthcare",
+      "conviction_p": 0.5733920018299743,
+      "reason": "rebalance_target",
+      "decision_locked_at_utc": "2026-12-18T15:26:11.207022+00:00",
+      "slippage_bps": 5.0,
+      "fees_usd": 0.06
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "ABT",
+      "side": "buy",
+      "shares": 1.142068,
+      "price": 105.07,
+      "notional_usd": 120.0,
+      "archetype": "healthcare",
+      "conviction_p": 0.5596635801507588,
+      "reason": "rebalance_target",
+      "decision_locked_at_utc": "2026-12-18T15:26:11.207022+00:00",
+      "slippage_bps": 5.0,
+      "fees_usd": 0.06
+    }
+  ]
 }

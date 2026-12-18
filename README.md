@@ -1,6 +1,6 @@
 # 📄 Quant Bot — Public Paper-Trading Proof
 
-_Last refreshed: 2026-12-18T02:09:56.931847+00:00 · published from `quant-bot-live-proof`._
+_Last refreshed: 2026-12-18T15:26:11.288146+00:00 · published from `quant-bot-live-proof`._
 
 ---
 
@@ -8,26 +8,38 @@ _Last refreshed: 2026-12-18T02:09:56.931847+00:00 · published from `quant-bot-l
 
 | Metric | Value |
 | --- | ---: |
-| Wallet value (started at $1,000.00) | **$999.86** |
-| Total return | **-0.01%** |
-| Profit / loss | $-0.14 |
-| Cash on hand | $999.86 |
-| Invested in stocks | $0.00 |
-| Fees + slippage paid | $1.73 |
-| Days tracked | 38 |
+| Wallet value (started at $1,000.00) | **$999.74** |
+| Total return | **-0.03%** |
+| Profit / loss | $-0.26 |
+| Cash on hand | $759.86 |
+| Invested in stocks | $239.88 |
+| Fees + slippage paid | $1.85 |
+| Days tracked | 39 |
 | Started | 2026-10-21 |
 
 ## Today's positions
 
-_No open positions yet._
+| Ticker | Sector | Shares | Paid | Now | Value | P&L | Verify |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| **ABBV** | healthcare | 0.4210 | $285.05 | $284.90 | $119.94 | -0.05% | [Yahoo](https://finance.yahoo.com/quote/ABBV) |
+| **ABT** | healthcare | 1.1421 | $105.07 | $105.02 | $119.94 | -0.05% | [Yahoo](https://finance.yahoo.com/quote/ABT) |
 
 ## Today's scan — diversified Top-10 candidates
 
-_Session 2026-12-17 (data as of 2026-12-17; source live_latest_session)._
+_Session 2026-12-18 (data as of 2026-12-18; source live_latest_session)._
 
 | # | Ticker | Sector | Conviction | Edge (bps) | Target | Verify |
 | ---: | --- | --- | ---: | ---: | ---: | --- |
-| 1 | **AFGE** | financials | 49.3% | 5.4 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AFGE) |
+| 1 | **ABBV** | healthcare | 57.3% | 124.7 | $120.00 | [Yahoo](https://finance.yahoo.com/quote/ABBV) |
+| 2 | **ABT** | healthcare | 56.0% | 118.8 | $120.00 | [Yahoo](https://finance.yahoo.com/quote/ABT) |
+| 3 | **ADBE** | technology | 53.8% | 50.2 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/ADBE) |
+| 4 | **AAPL** | technology | 53.3% | 47.4 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AAPL) |
+| 5 | **AEP** | utilities | 52.4% | 21.8 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AEP) |
+| 6 | **ADNT** | industrials | 51.4% | 17.3 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/ADNT) |
+| 7 | **AFGE** | financials | 52.5% | 0.0 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AFGE) |
+| 8 | **AGO** | financials | 52.8% | 0.0 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/AGO) |
+| 9 | **ALGT** | industrials | 49.6% | 12.8 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/ALGT) |
+| 10 | **ALTG** | consumer | 48.9% | 1.7 | $0.00 | [Yahoo](https://finance.yahoo.com/quote/ALTG) |
 
 ## Out-of-sample simulation
 
@@ -248,10 +260,16 @@ _Session 2026-12-17 (data as of 2026-12-17; source live_latest_session)._
 #### 2026-12-17 — day 38
 **Day 38 — Dec 17, 2026: Your $1,000.00 budget is now $999.86 (-$0.14 / -0.01%).**
 
+#### 2026-12-18 — day 39
+**Day 39 — Dec 18, 2026: Your $1,000.00 budget is now $999.74 (-$0.26 / -0.03%).**
+- Bought 0.421 shares ($120.00) of ABBV (healthcare) at $285.05 because AI conviction is 57.3%.
+- Bought 1.1421 shares ($120.00) of ABT (healthcare) at $105.07 because AI conviction is 56.0%.
+
 ## Daily archive — one immutable file per session
 
 | Date | Wallet value | Return | Snapshot |
 | --- | ---: | ---: | --- |
+| 2026-12-18 | $999.74 | -0.03% | [2026-12-18.json](daily/2026-12-18.json) |
 | 2026-12-17 | $999.86 | -0.01% | [2026-12-17.json](daily/2026-12-17.json) |
 | 2026-12-16 | $999.86 | -0.01% | [2026-12-16.json](daily/2026-12-16.json) |
 | 2026-12-15 | $999.98 | -0.00% | [2026-12-15.json](daily/2026-12-15.json) |
